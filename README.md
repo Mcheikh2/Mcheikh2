@@ -1,13 +1,16 @@
-# Mohamed Amine Cheikh
+![Ronin](./ronin-c-wordmark-color-on-dark.png#gh-dark-mode-only)
+![Ronin](./ronin-c-wordmark-color-on-light.png#gh-light-mode-only)
 
-Senior Full-Stack Software Engineer
+# Ronin
 
-Building scalable web apps, SaaS products, APIs, automation systems, and cloud solutions.
+Just a man who loves open source and enjoys building random projects.
 
+## What you'll find here
 
-### Links
+Open-source projects, experiments, and ideas I'm exploring. I like learning by building and sharing what I make.
+
+[Explore my repositories](https://github.com/Mcheikh2?tab=repositories)
+
+## Links
+
 [Portfolio](https://mohamedamine.dev) · [GitHub](https://github.com/Mcheikh2)
-
----
-
-> README longer than the codebase? Couldn't be me.
